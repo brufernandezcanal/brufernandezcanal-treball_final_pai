@@ -1,0 +1,136 @@
+hola/* Regla 1: Variables i estils generals de pàgina */
+:root {
+  --verd-bcn: #1b6b4d;
+  --verd-fosc: #114733;
+  --fons-clar: #f3f7f5;
+  --blanc: #ffffff;
+  --text-principal: #1e293b;
+  --error: #b91c1c;
+  --ok: #15803d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--fons-clar);
+  color: var(--text-principal);
+}
+
+/* Regla 2: Contenidor principal centrat i amb ombra suau */
+.contenidor-formulari {
+  max-width: 540px;
+  margin: 0 auto;
+  background-color: var(--blanc);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(17, 71, 51, 0.08);
+}
+
+.camp {
+  margin-bottom: 1.1rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Regla 3: Estats visuals de validació i focus */
+input.no-valid,
+select.no-valid {
+  border-color: var(--error);
+  background-color: #fef2f2;
+}
+
+input.valid,
+select.valid {
+  border-color: var(--ok);
+}
+
+.grup-contrasenya {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-visibilitat {
+  padding: 0 0.85rem;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  background: #f8fafc;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Regla 4: Missatges d'ajuda i d'error */
+.ajuda {
+  display: block;
+  color: #475569;
+  font-size: 0.82rem;
+  margin-top: 0.3rem;
+}
+
+.missatge-error {
+  display: block;
+  color: var(--error);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 0.3rem;
+  min-height: 1.1em;
+}
+
+/* Regla 5: Botons i caixa de resum */
+.accions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.btn-primari {
+  background-color: var(--verd-bcn);
+  color: var(--blanc);
+  border: none;
+  padding: 0.7rem 1.3rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secundari {
+  background-color: #e2e8f0;
+  color: var(--text-principal);
+  border: none;
+  padding: 0.7rem 1.1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.resum {
+  margin-top: 1.5rem;
+  padding: 1.1rem;
+  border-radius: 8px;
+  background-color: #ecfdf5;
+  border: 1px solid #86efac;
+}
+
+.ocult {
+  display: none;
+}

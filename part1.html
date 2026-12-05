@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Part 1 — Registre i participació | Aire Net BCN</title>
+  <link rel="stylesheet" href="part 1.css" />
+</head>
+<body>
+  <main class="contenidor-formulari">
+    <h1>Participa per un aire més net a Barcelona</h1>
+    <p class="subtitol">Formulari d'inscripció a la comunitat informativa sobre qualitat de l'aire.</p>
+
+    <form id="formulariRegistre" novalidate>
+      <div class="camp">
+        <label for="nomCognoms">Nom i cognoms</label>
+        <input type="text" id="nomCognoms" name="nomCognoms" placeholder="Ex: Maria Soler Puig" autocomplete="name" />
+        <small class="missatge-error" id="error-nomCognoms" aria-live="polite"></small>
+      </div>
+
+      <div class="camp">
+        <label for="rangEdat">Rang d'edat</label>
+        <select id="rangEdat" name="rangEdat">
+          <option value="">Selecciona una opció</option>
+          <option value="0-17">0-17</option>
+          <option value="18-25">18-25</option>
+          <option value="26-40">26-40</option>
+          <option value="41-55">41-55</option>
+          <option value="56-65">56-65</option>
+          <option value="mes-65">més de 65</option>
+        </select>
+        <small class="missatge-error" id="error-rangEdat" aria-live="polite"></small>
+      </div>
+
+      <div class="camp">
+        <label for="codiPostal">Codi postal</label>
+        <input type="text" id="codiPostal" name="codiPostal" inputmode="numeric" maxlength="5" placeholder="Ex: 08007" />
+        <small class="missatge-error" id="error-codiPostal" aria-live="polite"></small>
+      </div>
+
+      <div class="camp">
+        <label for="correu">Correu electrònic</label>
+        <input type="email" id="correu" name="correu" placeholder="Ex: maria@exemple.cat" autocomplete="email" />
+        <small class="missatge-error" id="error-correu" aria-live="polite"></small>
+      </div>
+
+      <div class="camp">
+        <label for="contrasenya">Contrasenya</label>
+        <div class="grup-contrasenya">
+          <input type="password" id="contrasenya" name="contrasenya" autocomplete="new-password" />
+          <button type="button" class="btn-visibilitat" data-target="contrasenya">Mostrar</button>
+        </div>
+        <small class="ajuda">Mínim 8 caràcters: 1 majúscula, 1 minúscula, 2 dígits i 1 signe especial (!, @, #, $, %, &amp;, ?).</small>
+        <small class="missatge-error" id="error-contrasenya" aria-live="polite"></small>
+      </div>
+
+      <div class="camp">
+        <label for="confirmacio">Confirmació de la contrasenya</label>
+        <div class="grup-contrasenya">
+          <input type="password" id="confirmacio" name="confirmacio" autocomplete="new-password" />
+          <button type="button" class="btn-visibilitat" data-target="confirmacio">Mostrar</button>
+        </div>
+        <small class="missatge-error" id="error-confirmacio" aria-live="polite"></small>
+      </div>
+
+      <div class="camp camp-checkbox">
+        <label class="etiqueta-checkbox" for="privacitat">
+          <input type="checkbox" id="privacitat" name="privacitat" />
+          <span>Accepto la política de privacitat i el tractament local de les dades.</span>
+        </label>
+        <small class="missatge-error" id="error-privacitat" aria-live="polite"></small>
+      </div>
+
+      <div class="accions">
+        <button type="button" id="btnEsborrar" class="btn-secundari">Esborrar</button>
+        <button type="submit" id="btnEnviar" class="btn-primari">Enviar</button>
+      </div>
+    </form>
+
+    <section id="resumEnviament" class="resum ocult" aria-live="polite"></section>
+  </main>
+
+  <script src="part 1.js"></script>
+</body>
+</html>
