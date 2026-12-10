@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #1e293b;
+  background-color: #f8fafc;
+}
+
+.marc {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.capcalera {
+  background-color: #114733;
+  color: #ffffff;
+  padding: 1rem 0;
+}
+
+.capcalera .marc {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.marca {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.menu-navegacio {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-navegacio a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.menu-navegacio a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.hero {
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.seccio {
+  margin-top: 2.5rem;
+}
+
+.graella-zones {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.targeta {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1.25rem;
+  border: 1px solid #e2e8f0;
+}
+
+.targeta-alta {
+  border-top: 4px solid #dc2626;
+}
+
+.targeta-baixa {
+  border-top: 4px solid #16a34a;
+}
+
+.peu {
+  margin-top: 3rem;
+  padding: 1.5rem 0;
+  background-color: #e2e8f0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .graella-zones {
+    grid-template-columns: 1fr;
+  }
+}

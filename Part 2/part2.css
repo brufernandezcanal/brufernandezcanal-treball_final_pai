@@ -1,0 +1,49 @@
+/* Regla 1: Contenidor de resultats dels exercicis */
+#resultats,
+.zona-resultats {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 10px;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+}
+
+/* Regla 2: Targeta destacada per als indicadors numèrics */
+.dada-destacada {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #114733;
+  background-color: #ecfdf5;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid #1b6b4d;
+  border-radius: 6px;
+}
+
+/* Regla 3: Llista dinàmica de districtes */
+.llista-districtes {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+
+.llista-districtes li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.45rem 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Regla 4: Estil per a dades sense identificar */
+.districte-desconegut {
+  font-style: italic;
+  color: #64748b;
+}
+
+/* Regla 5: Controls del selector de l'exercici 2.4 */
+.bloc-selector {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
