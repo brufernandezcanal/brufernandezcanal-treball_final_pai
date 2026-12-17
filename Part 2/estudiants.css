@@ -1,0 +1,78 @@
+#resultats {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 20px;
+  color: #000000;
+}
+
+.res-bloc {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.res-titol {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #006d77;
+  letter-spacing: 0.01em;
+}
+
+.res-xifra {
+  margin: 2px 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #006d77;
+}
+
+.res-text {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #000000;
+}
+
+.res-llista {
+  list-style: none;
+  margin: 6px 0 0 0;
+  padding: 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+.res-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 4px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.93rem;
+}
+
+.res-item--desconegut {
+  color: #000000;
+  background-color: #f8fafc;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.res-valor {
+  font-weight: 600;
+  color: #000000;
+  font-variant-numeric: tabular-nums;
+}
+
+.res-selector-wrap select {
+  padding: 7px 10px;
+  font-size: 0.92rem;
+  color: #000000;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 0;
+}
+
+.res-detall {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+}
