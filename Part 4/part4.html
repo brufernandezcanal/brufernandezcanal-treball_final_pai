@@ -3,67 +3,180 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aire Net BCN — Qualitat de l'aire a Barcelona</title>
+  <meta name="theme-color" content="#173f35" />
+  <meta name="description" content="Consciencem Barcelona: idees i informació per cuidar l'aire, els carrers i els espais verds de la ciutat." />
+  <title>Consciencem Barcelona — Una ciutat més verda comença amb tu</title>
   <link rel="stylesheet" href="part4.css" />
+  <script src="part4.js" defer></script>
 </head>
 <body>
   <header class="capcalera">
-    <div class="marc">
-      <a href="#inici" class="marca">Aire Net BCN</a>
-      <nav aria-label="Navegació principal">
-        <ul class="menu-navegacio">
-          <li><a href="#inici">Inici</a></li>
-          <li><a href="#zones">Zones amb més i menys contaminació</a></li>
-          <li><a href="#conscienciacio">Com actuar</a></li>
-        </ul>
+    <div class="marc capcalera-interior">
+      <a href="#inici" class="marca" aria-label="Consciencem Barcelona, inici">
+        <span class="marca-icona" aria-hidden="true">✳</span>
+        <span>Consciencem <b>Barcelona</b></span>
+      </a>
+      <button class="boto-menu" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="visually-hidden">Obre o tanca el menú</span>
+        <span class="boto-menu-linia"></span>
+        <span class="boto-menu-linia"></span>
+        <span class="boto-menu-linia"></span>
+      </button>
+      <nav id="menu-principal" class="navegacio" aria-label="Navegació principal">
+        <a href="#inici">Inici</a>
+        <a href="#zones">La ciutat i l'aire</a>
+        <a href="#accions">Què hi podem fer?</a>
       </nav>
     </div>
   </header>
 
-  <main class="marc">
+  <main>
     <section id="inici" class="hero">
-      <h1>Coneix l'aire que respirem a Barcelona</h1>
-      <p>
-        Aquest projecte compara les zones de Barcelona amb nivells més alts i més baixos
-        de contaminació atmosfèrica per promoure una mobilitat i una ciutat més saludables.
-      </p>
+      <div class="hero-foto" role="img" aria-label="Vista de Barcelona amb la Sagrada Família i la ciutat al fons"></div>
+      <div class="hero-contingut marc">
+        <p class="etiqueta"><span></span> Una ciutat viva, una responsabilitat compartida</p>
+        <h1>Barcelona, més verda <em>comença amb tu.</em></h1>
+        <p class="hero-text">
+          La ciutat és casa nostra: els carrers que compartim, l'aire que respirem
+          i els parcs on ens trobem. Petits canvis en el dia a dia poden fer-la
+          més saludable, agradable i sostenible per a tothom.
+        </p>
+        <a class="boto boto-clar" href="#zones">Descobreix la ciutat <span aria-hidden="true">↓</span></a>
+        <div class="hero-peu">
+          <span class="hero-ratlla"></span>
+          <span>Una iniciativa d'estudiants de la UAB</span>
+        </div>
+      </div>
+      <div class="hero-foto-credit">Barcelona, ciutat per cuidar</div>
     </section>
 
-    <section id="zones" class="seccio">
-      <h2>Contrast entre zones de la ciutat</h2>
-      <div class="graella-zones">
-        <article class="targeta targeta-alta">
-          <h3>Zones amb més pressió atmosfèrica</h3>
-          <p>
-            Corredors de trànsit intens i eixos urbans densos, com l'Eixample o Gràcia,
-            on el trànsit rodat sol incrementar els nivells de NO₂ i partícules en suspensió.
-          </p>
-        </article>
-        <article class="targeta targeta-baixa">
-          <h3>Zones amb més ventilació i verd</h3>
-          <p>
-            Entorns més oberts, propers al litoral o amb més presència de massa verda,
-            com zones de Collserola o àrees amb brisa marina i menys densitat viària.
-          </p>
-        </article>
+    <section class="intro seccio marc" aria-labelledby="sobre-titol">
+      <div class="intro-titol">
+        <p class="etiqueta etiqueta-verda">Per què som aquí?</p>
+        <h2 id="sobre-titol">La ciutat que volem també depèn de nosaltres.</h2>
+      </div>
+      <div class="intro-text">
+        <p>
+          <strong>Consciencem Barcelona</strong> és una pàgina creada per estudiants
+          del grau de Gestió de Ciutats Intel·ligents i Sostenibles de la Universitat
+          Autònoma de Barcelona. Volem apropar la sostenibilitat a la vida quotidiana
+          i animar la població barcelonina a implicar-se en la cura de la ciutat.
+        </p>
+        <p>
+          Aquí trobaràs informació per entendre com el trànsit i els hàbits urbans
+          influeixen en la qualitat de l'aire, i propostes senzilles per reduir
+          l'impacte ambiental. No cal fer-ho tot de cop: cada decisió compta.
+        </p>
+        <details class="desplegable">
+          <summary>Què vol dir tenir una ciutat més sostenible?</summary>
+          <p>Vol dir cuidar alhora el medi ambient i la qualitat de vida: moure'ns amb menys emissions, protegir els espais verds, consumir amb responsabilitat i fer barris més saludables i accessibles.</p>
+        </details>
+        <details class="desplegable">
+          <summary>Qui hi ha darrere d'aquest projecte?</summary>
+          <p>Som estudiants de la Universitat Autònoma de Barcelona, del grau de Gestió de Ciutats Intel·ligents i Sostenibles. Aquest projecte forma part del nostre treball acadèmic.</p>
+        </details>
+        <details class="desplegable">
+          <summary>Desenvolupadors</summary>
+          <p>Daniel Izquierdo Villanueva<br />Bru Fernández Canal</p>
+        </details>
       </div>
     </section>
 
-    <section id="conscienciacio" class="seccio">
-      <h2>Conscienciació i hàbits sostenibles</h2>
-      <p>
-        Prioritzar el transport públic, caminar o anar en bicicleta en desplaçaments curts
-        ajuda a reduir les emissions locals i a millorar la salut col·lectiva.
-      </p>
+    <section id="zones" class="seccio zones">
+      <div class="marc">
+        <div class="capcalera-seccio">
+          <div>
+            <p class="etiqueta etiqueta-verda">Mirem el nostre entorn</p>
+            <h2>Una ciutat, molts aires diferents.</h2>
+          </div>
+          <p>El trànsit, la densitat urbana, el vent i la vegetació poden influir en la qualitat de l'aire de cada zona.</p>
+        </div>
+
+        <div class="graella-zones">
+          <article class="targeta-zona">
+            <div class="zona-foto zona-foto-eixample" role="img" aria-label="Carrers urbans de Barcelona amb edificis i trànsit"></div>
+            <div class="zona-cos">
+              <span class="numero-zona">01 / MÉS TRÀNSIT</span>
+              <h3>Eixos viaris i carrers densos</h3>
+              <p>En vies amb molt trànsit, com alguns trams de l'Eixample i grans avingudes, els vehicles poden contribuir a concentracions més elevades de contaminants com el diòxid de nitrogen.</p>
+              <span class="zona-etiqueta"><span class="punt punt-terracota"></span> Atenció a les emissions del trànsit</span>
+            </div>
+          </article>
+          <article class="targeta-zona">
+            <div class="zona-foto zona-foto-glories" role="img" aria-label="Zona urbana de Barcelona amb avingudes i espais oberts"></div>
+            <div class="zona-cos">
+              <span class="numero-zona">02 / PUNTS DE CONNEXIÓ</span>
+              <h3>Places i nusos de mobilitat</h3>
+              <p>Les zones al voltant de grans cruïlles i accessos, com l'entorn de les Glòries, concentren desplaçaments. La qualitat de l'aire varia segons el moment, el temps i les mesures aplicades.</p>
+              <span class="zona-etiqueta"><span class="punt punt-groc"></span> Situació variable al llarg del dia</span>
+            </div>
+          </article>
+          <article class="targeta-zona targeta-zona-verda">
+            <div class="zona-foto zona-foto-parc" role="img" aria-label="Arbrat frondós en un parc de Barcelona"></div>
+            <div class="zona-cos">
+              <span class="numero-zona">03 / MÉS VERD</span>
+              <h3>Parcs i entorns oberts</h3>
+              <p>Parcs com la Ciutadella i els espais propers a Collserola ofereixen ombra, natura i llocs per respirar. La vegetació és valuosa, tot i que no substitueix la reducció de les emissions.</p>
+              <span class="zona-etiqueta"><span class="punt punt-verd"></span> Espais per gaudir i protegir</span>
+            </div>
+          </article>
+        </div>
+        <p class="nota-zones">Aquestes descripcions són orientatives i no representen mesuraments en temps real ni una classificació oficial. Per consultar dades actualitzades, visita els canals de qualitat de l'aire de l'Ajuntament de Barcelona.</p>
+      </div>
+    </section>
+
+    <section id="accions" class="seccio accions">
+      <div class="marc">
+        <div class="capcalera-seccio capcalera-accions">
+          <div>
+            <p class="etiqueta etiqueta-verda">Canvis que sumen</p>
+            <h2>Menys emissions, més vida al carrer.</h2>
+          </div>
+          <p>No cal esperar a demà. Tria una idea i prova-la aquesta setmana.</p>
+        </div>
+        <div class="graella-accions">
+          <article class="targeta-accio">
+            <span class="accio-icona" aria-hidden="true">↗</span>
+            <span class="accio-numero">01</span>
+            <h3>Mou-te de manera sostenible</h3>
+            <p>Per als trajectes curts, camina o agafa la bici. Per a distàncies més llargues, prioritza el transport públic o comparteix vehicle.</p>
+          </article>
+          <article class="targeta-accio">
+            <span class="accio-icona" aria-hidden="true">⌂</span>
+            <span class="accio-numero">02</span>
+            <h3>Estalvia energia a casa</h3>
+            <p>Apaga els llums que no necessites, ajusta la climatització i aprofita la llum natural. L'energia que estalviem també redueix emissions.</p>
+          </article>
+          <article class="targeta-accio">
+            <span class="accio-icona" aria-hidden="true">♧</span>
+            <span class="accio-numero">03</span>
+            <h3>Cuida els espais compartits</h3>
+            <p>Respecta els arbres i els parcs, evita els residus d'un sol ús i separa correctament allò que llences. El barri és de tothom.</p>
+          </article>
+          <article class="targeta-accio">
+            <span class="accio-icona" aria-hidden="true">♡</span>
+            <span class="accio-numero">04</span>
+            <h3>Fes córrer les bones idees</h3>
+            <p>Parla d'aquests hàbits amb la família i els amics. Quan moltes persones s'hi impliquen, el canvi es nota a tota la ciutat.</p>
+          </article>
+        </div>
+        <div class="crida-final">
+          <div>
+            <p class="etiqueta etiqueta-clara">El futur també es construeix al barri</p>
+            <h2>Una Barcelona més neta comença amb un petit gest.</h2>
+          </div>
+          <a class="boto boto-fosc" href="#inici">Torna a l'inici <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="peu">
-    <div class="marc">
-      <p>Projecte PAI — Grau de Gestió de Ciutats Intel·ligents i Sostenibles (UAB)</p>
+    <div class="marc peu-interior">
+      <a href="#inici" class="marca marca-peu"><span class="marca-icona" aria-hidden="true">✳</span><span>Consciencem <b>Barcelona</b></span></a>
+      <p>Projecte acadèmic · Gestió de Ciutats Intel·ligents i Sostenibles · UAB</p>
+      <span class="peu-credit">Fet amb cura per la ciutat <span aria-hidden="true">♡</span></span>
     </div>
   </footer>
-
-  <script src="part4.js"></script>   
 </body>
 </html>
